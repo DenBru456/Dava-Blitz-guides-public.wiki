@@ -4,11 +4,13 @@
 
 [old wot tank exporter](https://koreanrandom.com/forum/topic/1495-wot-tank-viewer-version-1017/)
 
+[old wot versions](https://wot.djgappa.com/)
+
 [XML editor](https://github.com/mikeoverbay/XML_Editor) some wot XML's are "encoded"
 
 [WinRar](https://www.rarlab.com/)/[7zip](https://www.7-zip.org/)/[PkgExplorer](https://github.com/mikeoverbay/PKGexplorer) to unpack/open .pkg manually
 
-# Exporting(Blender, Pkg tools, XML editor)
+
 
 
 
