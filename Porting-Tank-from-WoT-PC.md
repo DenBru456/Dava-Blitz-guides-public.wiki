@@ -70,7 +70,7 @@ Alpha - X normal
 
 **AM:**  
 RGB - color  
-A in tracks - ambient occlusion?  
+A in tracks - ambient occlusion    
 
 
 ![image](https://github.com/DenBru456/Dava-Blitz-guides-public/blob/main/wiki_images/WoT_PC/GMM_explained.png)
