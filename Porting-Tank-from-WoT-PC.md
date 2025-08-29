@@ -46,11 +46,16 @@ usually Blue and Alpha is used
 
 GMM:  
 Red - glossiness  
-Green - metalness  
-Blue - surface area for detail map  
+Green - metallness  
+Blue - surface area for paint  
+
+G tells intensity of detail_map amd type of it I guess?  
+Gray seems to be Red  
+Black is Green/Blue  
+Grayish black is Alpha  
 
 AO:  
-Red - paint?  
+Red - no idea
 Green - ambient occlusion  
 Blue - ?  
 Alpha - usual camo mask  
