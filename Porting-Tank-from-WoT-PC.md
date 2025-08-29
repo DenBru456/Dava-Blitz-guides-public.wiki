@@ -36,7 +36,7 @@ it does have use if you plan to open wot pc model's in its format
 
 https://www.youtube.com/watch?v=RjzhcPWdSwc useful guide from chems
 
-Details_map:  
+**Details_map:**  
 Red - scratchiness  
 Green - inverted Blue  
 Blue - corrosion  
@@ -44,7 +44,7 @@ Alpha - surface area to apply
 
 usually Blue and Alpha is used  
 
-GMM:  
+**GMM:**  
 Red - glossiness  
 Green - metallness  
 Blue - surface area for paint  
@@ -54,7 +54,7 @@ Gray seems to be Red
 Black is Green/Blue  
 Grayish black is Alpha  
 
-AO:  
+**AO:**  
 Red - no idea
 Green - ambient occlusion  
 Blue - ?  
@@ -62,28 +62,31 @@ Alpha - usual camo mask
 
 AO is not present in maps and hangars  
 
-ANM:  
+**ANM:**  
 Red - transparency  
 Green - Y normal  
 Blue - ?  
 Alpha - X normal  
 
-AM:  
+**AM:**  
 RGB - color  
 A in tracks - ambient occlusion?  
 
-Old WoT:
-
-Texture_Name:
-Color texture
-
-CM: 
-usual camo mask
-
-SM:
-Gloss?
 
 ![image](https://github.com/DenBru456/Dava-Blitz-guides-public/blob/main/wiki_images/WoT_PC/GMM_explained.png)
+
+
+## Old WoT:
+
+**Texture_Name:**
+Color texture
+
+**CM:** 
+usual camo mask
+
+**SM:**
+Gloss?
+
 
 
 
