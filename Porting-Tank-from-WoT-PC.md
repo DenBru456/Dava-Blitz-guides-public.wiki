@@ -78,6 +78,8 @@ usual camo mask
 SM:
 Gloss?
 
+![image](https://github.com/DenBru456/Dava-Blitz-guides-public/blob/main/wiki_images/WoT_PC/GMM_explained.png)
+
 
 
 
