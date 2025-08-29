@@ -49,13 +49,13 @@ Red - glossiness
 Green - metallness  
 Blue - surface area for paint  
 
-G tells intensity of detail_map amd type of it I guess?  
+G tells intensity of detail_map and type of it I guess?  
 Gray seems to be Red  
 Black is Green/Blue  
 Grayish black is Alpha  
 
 **AO:**  
-Red - no idea
+Red - no idea  
 Green - ambient occlusion  
 Blue - ?  
 Alpha - usual camo mask  
