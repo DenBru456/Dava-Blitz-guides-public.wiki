@@ -55,10 +55,13 @@ Black is Green/Blue
 Grayish black is Alpha  
 
 **AO:**  
-Red - no idea  
+Red - some people say it's shader mask for weather  
 Green - ambient occlusion  
-Blue - ?  
+Blue -  no idea, but Lesta uses it on shiny parts  
 Alpha - usual camo mask  
+
+
+
 
 AO is not present in maps and hangars  
 
