@@ -34,34 +34,34 @@ it does have use if you plan to open wot pc model's in its format
 
 # WoT Textures explained
 
-Details_map:
-Red - scratchiness
-Green - inverted Blue
-Blue - corrosion
-Alpha - surface area to apply 
+Details_map:  
+Red - scratchiness  
+Green - inverted Blue  
+Blue - corrosion  
+Alpha - surface area to apply  
 
-usually Blue and Alpha is used
+usually Blue and Alpha is used  
 
-GMM:
-Red - glossiness
-Green - metalness 
-Blue - surface area for detail map
+GMM:  
+Red - glossiness  
+Green - metalness  
+Blue - surface area for detail map  
 
-AO:
-Red - paint?
-Green - ambient occlusion
-Blue - ?
-Alpha - usual camo mask
+AO:  
+Red - paint?  
+Green - ambient occlusion  
+Blue - ?  
+Alpha - usual camo mask  
 
-ANM:
-Red - transparency
-Green - Y normal
-Blue - ?
-Alpha - X normal
+ANM:  
+Red - transparency  
+Green - Y normal  
+Blue - ?  
+Alpha - X normal  
 
-AM:
-RGB - color
-A in tracks - ambient occlusion?
+AM:  
+RGB - color  
+A in tracks - ambient occlusion?  
 
 
 
