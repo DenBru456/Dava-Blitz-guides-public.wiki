@@ -34,6 +34,8 @@ it does have use if you plan to open wot pc model's in its format
 
 # WoT Textures explained
 
+https://www.youtube.com/watch?v=RjzhcPWdSwc useful guide from chems
+
 Details_map:  
 Red - scratchiness  
 Green - inverted Blue  
@@ -64,6 +66,19 @@ Alpha - X normal
 AM:  
 RGB - color  
 A in tracks - ambient occlusion?  
+
+Old WoT:
+
+Texture_Name:
+Color texture
+
+CM: 
+usual camo mask
+
+SM:
+Gloss?
+
+
 
 
 
