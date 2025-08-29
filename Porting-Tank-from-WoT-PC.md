@@ -53,6 +53,8 @@ Green - ambient occlusion
 Blue - ?  
 Alpha - usual camo mask  
 
+AO is not present in maps and hangars  
+
 ANM:  
 Red - transparency  
 Green - Y normal  
