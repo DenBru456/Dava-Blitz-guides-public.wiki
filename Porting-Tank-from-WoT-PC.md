@@ -27,7 +27,7 @@ or in TE press on model info
 
 # Taking assets
 In TE you can just press "Extract to res_mods folder" and it will pretty much unpack all stuff, except collision local models/hangarShadowMap/Proxy(low  lods texture), usual or crashed depending how you loaded it  
-You can also use export fbx without textures(unless you are lazy to get details map) if you need only lod0 and everything positioned to xml  
+You can also use export fbx without textures if you need only lod0 and everything positioned to xml  
 
 in Blender plugin....you can just keep model and use pkg tools to export textures  
 it does have use if you plan to open wot pc model's in its format
