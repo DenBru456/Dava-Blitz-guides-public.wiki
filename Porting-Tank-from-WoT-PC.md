@@ -32,6 +32,37 @@ You can also use export fbx without textures if you need only lod0 and everythin
 in Blender plugin....you can just keep model and use pkg tools to export textures  
 it does have use if you plan to open wot pc model's in its format
 
+# WoT Textures explained
+
+Details_map:
+Red - scratchiness
+Green - inverted Blue
+Blue - corrosion
+Alpha - surface area to apply 
+
+usually Blue and Alpha is used
+
+GMM:
+Red - glossiness
+Green - metalness 
+Blue - surface area for detail map
+
+AO:
+Red - paint?
+Green - ambient occlusion
+Blue - ?
+Alpha - usual camo mask
+
+ANM:
+Red - transparency
+Green - Y normal
+Blue - ?
+Alpha - X normal
+
+AM:
+RGB - color
+A in tracks - ambient occlusion?
+
 
 
 
