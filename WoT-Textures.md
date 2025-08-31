@@ -1,6 +1,8 @@
 # Tank
 https://www.youtube.com/watch?v=RjzhcPWdSwc useful guide from chems
 
+
+
 **Details_map:**  
 R - scratchiness  
 G - inverted Blue  
