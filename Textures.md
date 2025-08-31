@@ -29,7 +29,10 @@ Any BC3 linear Data texture, with Alpha moved to Red channel
 CM, and in theory MISC without emissive   
 
 # Camos
-I noticed that pbr and non pbr camos both are linear and pbr textures are darker
+The only difference is _BC and texture_name:  
+1. They use same Linear encodings  
+2. Opaque uses BC1  
+3. PBR is darker  
 
  
 ## Tools
