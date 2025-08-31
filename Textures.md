@@ -16,40 +16,36 @@ Emissive works only with flag on in model, by default it is black
 **RM** - roughness/metallic map (**G**-Metallic  **A**-Roughness) 
 
 ## Encodings
-**BC3 linear:**  
-AM, NM, NM/ANM, MISC, MASK, RM, CM(optional)  
+**BC3 Linear:**  
+AM, NM, NM/ANM, MISC, MASK, RM    
 
 **BC3 sRGB:**  
-BC  
+BC, tank PBR won't work without it    
+  
 
-**BC1 no alpha(size over quality):**  
-Non PBR NM
-Any BC3 linear Data texture, with Alpha moved to Red channel 
+**BC1 Linear no alpha(size over quality):**  
+Non PBR NM   
+Any Data texture, with Alpha moved to Red channel  
 
-**L8/A8 .pvr:**  
+
+**L8/A8:**  
 CM 
-A8 is usually in legendary camos but works on any CM  
+A8 is usually in legendary camos but works on any CM 
 
-# Other Tanks folder stuff 
-
-# Camouflages
+## Camouflages
 Crash camo can be found here
 The only difference is _BC and texture_name:  
 1. They use same Linear encodings  
 2. Opaque uses BC1  
 3. PBR is darker  
-Also I noticed that only common/images_pbr has NM and RM, while others have only color texture  
+Only common/images_pbr has NM and RM, while others have only color texture  
 
 
-## Tanks/Common(Decals/Treads)  
-Just color textures, most treads using BC2 Linear with same RGB  
-
-## Crash 
-Nothing special, just turret ring for destroyed tank  
-
+## Extensions
+DDS, PNG, TGA, PVR(don't annoy modmakers)  
 
  
-## Tools
+# Tools
 **Non PS way:**
 1. Nvidia Texture Tools to open any .dds texture and save as .tga (works on any device)
 2. Any software capable of channel RGBA editing for comfort
