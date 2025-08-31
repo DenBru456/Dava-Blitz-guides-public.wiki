@@ -2,28 +2,28 @@
 https://www.youtube.com/watch?v=RjzhcPWdSwc useful guide from chems
 
 **Details_map:**  
-Red - scratchiness  
-Green - inverted Blue  
-Blue - corrosion  
-Alpha - surface area to apply  
+R - scratchiness  
+G - inverted Blue  
+B - corrosion  
+A - surface area to apply  
 
 usually Blue and Alpha is used  
 
 **GMM:**  
-Red - glossiness  
-Green - metallness  
-Blue - surface area for paint  
+R - glossiness  
+G - metallness  
+B - surface area for paint  
 
 G tells intensity of detail_map and type of it I guess?  
-Gray seems to be Red  
-Black is Green/Blue  
-Grayish black is Alpha  
+Gray seems to be R  
+Black is G/B  
+Grayish black is A  
 
 **AO:**  
-Red - some people say it's shader mask for weather  
-Green - ambient occlusion  
-Blue -  no idea, but can be seen on E50M 3d style    
-Alpha - usual camo mask  
+R - some people say it's shader mask for weather  
+G - ambient occlusion  
+B -  no idea, but can be seen on E50M 3d style    
+A - usual camo mask  
 
 
 
@@ -31,10 +31,10 @@ Alpha - usual camo mask
 AO is not present in maps and hangars  
 
 **ANM:**  
-Red - transparency  
-Green - Y normal  
-Blue - ?  
-Alpha - X normal  
+R - transparency  
+G - Y normal  
+B - ?  
+A - X normal  
 
 **AM:**  
 RGB - color  
