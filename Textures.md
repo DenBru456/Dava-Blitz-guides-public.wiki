@@ -36,7 +36,7 @@ The only difference is _BC and texture_name:
 3. PBR is darker  
 Also I noticed that only common/images_pbr has NM and RM, while others have only color texture  
 
-# Tanks/Common
+# Tanks/Common(Decals/Treads)  
 Just color textures, tho most treads using BC2 Linear with same RGB  
 
 
