@@ -10,8 +10,8 @@ A - surface area to apply
 usually Blue and Alpha is used  
 
 **GMM:**  
-R - glossiness  
-G - metallness  
+R - gloss  
+G - metalness  
 B - surface area for paint  
 
 G tells intensity of detail_map and type of it I guess?  
