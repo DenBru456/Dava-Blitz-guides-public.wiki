@@ -25,8 +25,9 @@ BC
 **BC1 no alpha(size over quality):**  
 Any BC3 linear Data texture, with Alpha moved to Red channel 
 
-**L8(old)/A8(new) .pvr:**  
-CM, and in theory MISC without emissive   
+**L8/A8 .pvr:**  
+CM 
+A8 is usually in legendary camos but works on any CM  
 
 # Camos
 The only difference is _BC and texture_name:  
