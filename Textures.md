@@ -1,3 +1,4 @@
+# Tanks
 ## Usual textures
 **Name_AM/Name**   - albedo map with baked AO + glossiness/transparency in Alpha channel    
 **NM**   - normal Open GL map   
@@ -5,7 +6,7 @@
 CM is also known as decal mask and can be turned off in some models  
 
 ## PBR textures
-**BC**   - base color map + transparency  
+**BC**   - base color map + transparency 
 ### Data textures(**R**-White   **B**-Black):  
 **NM/ANM**  - normal Open GL map   (**G**-NM  Green  **A**-NM Red)  
 For Blue channel game uses this formula z = sqrt(1 - x ** 2 - y ** 2)  
@@ -26,6 +27,9 @@ Any BC3 linear Data texture, with Alpha moved to Red channel
 
 **L8(old)/A8(new) .pvr:**  
 CM, and in theory MISC without emissive   
+
+# Camos
+I noticed that pbr and non pbr camos both are linear and pbr textures are darker
 
  
 ## Tools
