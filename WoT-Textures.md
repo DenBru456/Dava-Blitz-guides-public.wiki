@@ -22,7 +22,7 @@ Grayish black is Alpha
 **AO:**  
 Red - some people say it's shader mask for weather  
 Green - ambient occlusion  
-Blue -  no idea, but Lesta uses it on shiny parts  
+Blue -  no idea, but can be seen on E50M 3d style    
 Alpha - usual camo mask  
 
 
