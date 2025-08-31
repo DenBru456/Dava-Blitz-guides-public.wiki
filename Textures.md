@@ -15,6 +15,15 @@ Emissive works only with flag on in model, by default it is black
 **MASK** - camo/dirt map      (**G**-Dirt   **A**-Camo)   
 **RM** - roughness/metallic map (**G**-Metallic  **A**-Roughness) 
 
+## Camouflages
+Crash camo can be found here
+The only difference is _BC and texture_name:  
+1. They use same Linear encodings  
+2. Opaque uses BC1  
+3. PBR is darker  
+Only common/images_pbr has NM and RM, while others have only color texture  
+
+
 ## Encodings
 **BC3 Linear:**  
 AM, NM, NM/ANM, MISC, MASK, RM    
@@ -32,13 +41,7 @@ Any Data texture, with Alpha moved to Red channel
 CM 
 A8 is usually in legendary camos but works on any CM 
 
-## Camouflages
-Crash camo can be found here
-The only difference is _BC and texture_name:  
-1. They use same Linear encodings  
-2. Opaque uses BC1  
-3. PBR is darker  
-Only common/images_pbr has NM and RM, while others have only color texture  
+
 
 
 ## Extensions
