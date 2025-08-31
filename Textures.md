@@ -16,7 +16,7 @@ Emissive works only with flag on in model, by default it is black
 **RM** - roughness/metallic map (**G**-Metallic  **A**-Roughness) 
 
 ## Camouflages
-Crash camo can be found here
+Crash camo can be found in this folder  
 The only difference is _BC and texture_name:  
 1. They use same Linear encodings  
 2. Opaque uses BC1  
@@ -56,7 +56,7 @@ DDS, PNG, TGA, PVR(don't annoy modmakers)
 Note: you can use NVTT for Linear encoding, especially BC1 for Data textures (move alpha to red channel)  
 
 **PS way:**
-1. NVTT plugin to open/save stuff(linear only) + Intel plugin for saving as BC3 sRGB
+1. NVTT plugin to open/save stuff(linear only) + Intel plugin for saving as BC3 sRGB  
 Note: Don't try BC1 from Intel plugin, it's horrible
 2. If you don't wanna use Intel plugin, then use Paint.Net for BC3 sRGB
 
