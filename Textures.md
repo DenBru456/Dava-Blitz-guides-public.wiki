@@ -45,14 +45,15 @@ A8 is usually in legendary camos but works on any CM
 
 
 ## Extensions
-DDS, PNG, TGA, PVR(don't annoy modmakers)  
-
+DDS - main one  
+PNG, TGA - iirc have higher priority  
+PVR - for pc any texture as dds would do stuff same   
  
 # Tools
 **Non PS way:**
 1. Nvidia Texture Tools to open any .dds texture and save as .tga (works on any device)
 2. Any software capable of channel RGBA editing for comfort
-3. Paint.NET for saving textures as BC3 Linear/sRGB. 
+3. Paint.NET for saving textures as BC3 Linear/sRGB.  
 Note: you can use NVTT for Linear encoding, especially BC1 for Data textures (move alpha to red channel)  
 
 **PS way:**
