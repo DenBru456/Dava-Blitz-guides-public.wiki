@@ -23,6 +23,9 @@ The only difference is _BC and texture_name:
 3. PBR is darker  
 Only common/images_pbr has NM and RM, while others have only color texture  
 
+## Decals/Treads  
+For some reason treads use same RGB and BC2 Linear, except one  
+
 
 ## Encodings
 **BC3 Linear:**  
