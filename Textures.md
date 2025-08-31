@@ -37,6 +37,7 @@ BC, tank PBR won't work without it
 
 **BC1 Linear no alpha(size over quality):**  
 Non PBR NM   
+Opaque color textures outside Tank type  
 Any Data texture, with Alpha moved to Red channel  
 
 
