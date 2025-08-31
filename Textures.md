@@ -23,21 +23,29 @@ AM, NM, NM/ANM, MISC, MASK, RM, CM(optional)
 BC  
 
 **BC1 no alpha(size over quality):**  
+Non PBR NM
 Any BC3 linear Data texture, with Alpha moved to Red channel 
 
 **L8/A8 .pvr:**  
 CM 
 A8 is usually in legendary camos but works on any CM  
 
+# Other Tanks folder stuff 
+
 # Camouflages
+Crash camo can be found here
 The only difference is _BC and texture_name:  
 1. They use same Linear encodings  
 2. Opaque uses BC1  
 3. PBR is darker  
 Also I noticed that only common/images_pbr has NM and RM, while others have only color texture  
 
-# Tanks/Common(Decals/Treads)  
-Just color textures, tho most treads using BC2 Linear with same RGB  
+
+## Tanks/Common(Decals/Treads)  
+Just color textures, most treads using BC2 Linear with same RGB  
+
+## Crash 
+Nothing special, just turret ring for destroyed tank  
 
 
  
