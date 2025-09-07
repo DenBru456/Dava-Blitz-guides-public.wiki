@@ -1,6 +1,6 @@
 [Blender plugin](https://bitbucket.org/SkepticalFox/bigworld-blender-tools-wot-wowp-wows/downloads/) To open models in blender and see paths to files/get position
 
-[Tank Exporter](https://www.mediafire.com/file/x3atajlst6oluar/Tank_Exporter_146.msi/file) just a fancy cool thing, you can try [latest](https://github.com/mikeoverbay/TankExporter) but it has bunch of issues  
+[Tank Exporter](https://tnmshouse.com/tankexporter/) just a fancy cool thing, you can try [latest](https://github.com/mikeoverbay/TankExporter) but it has bunch of issues  
 
 
 
