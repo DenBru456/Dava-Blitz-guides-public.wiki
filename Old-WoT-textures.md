@@ -5,5 +5,10 @@ Color texture
 **CM:** 
 Camo mask
 
+**NM:**
+Normal map
+
 **SM:**
-Seems to specular map
+Specular map
+
+All have BC1 encoding
