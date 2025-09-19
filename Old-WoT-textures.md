@@ -1,6 +1,7 @@
 # Tank  
 **Texture_Name:**  
-Color texture  
+Color texture - RGB  
+Transparency - Alpha    
 
 **CM:**  
 Camo mask  
