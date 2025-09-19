@@ -3,7 +3,7 @@
 Color texture
 
 **CM:** 
-usual camo mask
+Camo mask
 
 **SM:**
-Gloss?
+Seems to specular map
