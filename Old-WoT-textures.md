@@ -6,8 +6,7 @@ Color texture
 Camo mask
 
 **NM:**
-Normal map
-
+Normal OpenGL XY map
 **SM:**
 Specular map
 
