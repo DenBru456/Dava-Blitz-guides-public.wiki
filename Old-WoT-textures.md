@@ -1,13 +1,14 @@
-# Tank
-**Texture_Name:**
-Color texture
+# Tank  
+**Texture_Name:**  
+Color texture  
 
-**CM:** 
-Camo mask
+**CM:**  
+Camo mask  
 
-**NM:**
-Normal OpenGL XY map
-**SM:**
-Specular map
+**NM:**  
+Normal OpenGL XYZ(RGB) map  
+It seems that old WoT used only manual Z channel  
+**SM:**  
+Specular map  
 
-All have BC1 encoding
+All have BC1 encoding  
