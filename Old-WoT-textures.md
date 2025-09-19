@@ -12,4 +12,4 @@ It seems that old WoT used only manual Z channel
 **SM:**  
 Specular map  
 
-All have BC1 encoding  
+All have BC1 encoding and BC2 for textures with Alpha
