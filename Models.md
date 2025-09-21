@@ -20,7 +20,7 @@ hull - obvious
 turret_01 - turret with id I guess from XML  
 chassis:  
 chassis - wheels id I guess?  
-lod 0 is empty but you add stuff as static suspensions parts   
+lod 0 is empty but you can add stuff as static suspensions parts   
 while lod1 and 2 are wheels for low devices I think   
 track - obvious  
 wheel - dynamic wheels? anyway they have only lod0  
