@@ -23,7 +23,7 @@ chassis - wheels id I guess?
 lod 0 is empty but you add stuff as static suspensions parts   
 while lod1 and 2 are wheels for low devices I think   
 track - obvious  
-wheel - dynamic wheels? anyway they have only lod0
+wheel - dynamic wheels? anyway they have only lod0  
 usually number id goes from front wheel to rear in X axis     
 
 
