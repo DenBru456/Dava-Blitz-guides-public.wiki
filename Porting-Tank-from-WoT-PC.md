@@ -94,6 +94,14 @@ You can "Blender File" tab and remap users there or use Selection > Ctrl L > Lin
 Or put everything, except tracks into one texture(but skins are in other of course) and align UVs for Android's "Plug and Play",  
 there won't be performance difference, also max resolution that blitz supports is 8k  
 
+## Custom lods
+1. Copy collection  
+2. Ctrl F2  0.001 to 1 or 1.001 to 2  
+3. Remap material users in blender file   
+4. Merge wheels to L and R chassis_chassis  
+5. Now add Decimate > 0.675 > Select rest > Ctrl L > Copy Modifiers > Ctrl A > Visual Geometry to Mesh  
+6. Repeat for lod2 but copy stuff from lod1  
+
 
 
 
