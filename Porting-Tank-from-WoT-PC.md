@@ -96,11 +96,11 @@ there won't be performance difference, also max resolution that blitz supports i
 
 ## Custom lods
 1. Copy collection  
-2. Ctrl F2  0.001 to 1 or 1.001 to 2  
-3. Remap material users in "Blender File" tab     
-4. Merge wheels to L and R chassis_chassis  
-5. Now add Decimate > 0.675 > Select rest > Ctrl L > Copy Modifiers > Ctrl A > Visual Geometry to Mesh  
-6. Repeat for lod2 but copy stuff from lod1  
+2. Remap material users in "Blender File" tab     
+3. Merge wheels to L and R chassis_chassis  
+4. Now add Decimate > 0.675 > Select rest > Ctrl L > Copy Modifiers > Ctrl A > Visual Geometry to Mesh  
+5. Repeat for lod2 but copy stuff from lod1  
+6. Ctrl F2  0.001 to 1 or 1.001 to 2  
 
 
 
