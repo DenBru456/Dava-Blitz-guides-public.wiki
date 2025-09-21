@@ -1,0 +1,30 @@
+hull_lod0  
+hull_nc_lod0  
+turret_01_lod0  
+turret_01_nc_lod0  
+chassis_chassis_lod0  
+chassis_track_L_lod0  
+chassis_track_R_lod0  
+chassis_track_crash_L_lod0  
+chassis_track_crash_R_lod0  
+chassis_wheel_L_01 (and other numbers)  
+chassis_wheel_L_01 (and other numbers)  
+
+I don't know what exactly _nc means but usually it's something optional:  
+you can rename it as you want but always put it as daughter object for parent  
+
+_nc or anything other - item that get's transparent in sniper mode
+usually such items are child objects in Resource Editor      
+_crash - for damaged and destroyed tracks, idk how to use it for other parts   
+hull - obvious 
+turret_01 - turret with id I guess from XML  
+chassis:  
+chassis - wheels id I guess?  
+lod 0 is empty but you add stuff as static suspensions parts   
+while lod1 and 2 are wheels for low devices I think   
+track - obvious  
+wheel - dynamic wheels? anyway they have only lod0
+usually number id goes from front wheel to rear in X axis     
+
+
+
