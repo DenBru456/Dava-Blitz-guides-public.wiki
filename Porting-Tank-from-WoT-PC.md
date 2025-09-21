@@ -43,6 +43,62 @@ Keep model and use pkg tools to export textures
 it does have use if you plan to open wot pc model's in its format
 
 
+# Start
+## Preparing objects/meshes   
+Select > Tab > Z Wireframe > select pieces > Ctrl L > P >  
+Selection or Material(for equipment or net)  
+
+1. Separate gun from mask  
+This is optional if you plan to use mask slice  
+
+2. Separate detailed parts from main one, faces should be "closed" mostly  
+Usually it's a thing for hull, turret and gun mask  
+You can merge equipment or net that have its own material with "detailed"  ones  
+
+This is optional step but with it you have ability to:  
+1. Make those exact thing transparent  
+2. Or use one base for two skins  
+
+3. Delete uv2 from tracks, this is bug   
+
+4. Separate from wheels "suspension"  
+
+5. Separate wheels one by one in row (top wheels are in same row as bottom ones),    
+staring from front wheel  
+You can select both wheel sets, press "/' and do it for both at the same time   
+
+Note: for lod 1 and rest, just keep wheel sets with suspension parts as it is  
+
+   
+ 
+
+
+## Rename object to blitz ones  
+You can try looking for them in XML, but usual set up is [this](https://github.com/DenBru456/Dava-Blitz-guides-public/wiki/Models)  
+You can use Ctrl + F2 for this, especially useful on wheels  
+
+## Rename materials
+tracks  
+chassis  
+hull  
+turret  
+gun  
+
+other materials:  
+equipment  
+net  
+etc
+
+You can "Blender File" tab and remap users there or use Selection > Ctrl L > Link Materials or remap it in material properties   
+
+Or put everything, except tracks into one texture(but skins are in other of course) and align UVs for Android's "Plug and Play",  
+there won't be performance difference, also max resolution that blitz supports is 8k  
+
+
+
+
+
+
 
 
 
