@@ -10,7 +10,7 @@ chassis_track_R_lod0
 chassis_track_crash_L_lod0  
 chassis_track_crash_R_lod0  
 chassis_wheel_L_01 (and other numbers)  
-chassis_wheel_L_01 (and other numbers)  
+chassis_wheel_R_01 (and other numbers)  
 
 
 **_nc or anything other** - usually detailed parts of parent,  
