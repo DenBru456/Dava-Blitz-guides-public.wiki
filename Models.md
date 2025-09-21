@@ -1,7 +1,9 @@
 hull_lod0  
 hull_nc_lod0  
 turret_01_lod0  
-turret_01_nc_lod0  
+turret_01_nc_lod0
+gun_01_lod0  
+gun_01_mask_lod0    
 chassis_chassis_lod0  
 chassis_track_L_lod0  
 chassis_track_R_lod0  
@@ -16,6 +18,9 @@ can be transparent in sniper with special DecorComponent
 **_crash** - for damaged and destroyed tracks, idk how to use it for other parts   
 **hull** - obvious  
 **turret_01** - turret with id I guess from XML  
+**gun_01** - obvious but one thing, mask can be separated with MaskSlice enabled in yaml  
+**gun_01_mask** - gun mask, with it MaskSlice can be turned off  
+
 chassis:  
 **chassis** - wheels id I guess?  
 lod 0 is empty but you can add stuff as static suspensions parts   
