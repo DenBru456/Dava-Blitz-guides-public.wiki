@@ -56,7 +56,7 @@ Usually it's a thing for hull, turret and gun mask
 You can merge equipment or net that have its own material with "detailed"  ones  
 
 This is optional step but with it you have ability to:  
-1. Make those exact thing transparent  
+1. Make those detailed things transparent  
 2. Or use one base for two skins  
 
 3. Delete uv2 from tracks, this is bug   
@@ -77,7 +77,7 @@ Note: for lod 1 and rest, just keep wheel sets with suspension parts as it is
 You can try looking for them in XML, but usual set up is [this](https://github.com/DenBru456/Dava-Blitz-guides-public/wiki/Models)  
 You can use Ctrl + F2 for this, especially useful on wheels  
 
-## Rename materials
+## Rename materials  
 tracks  
 chassis  
 hull  
@@ -89,15 +89,15 @@ equipment
 net  
 etc
 
-You can "Blender File" tab and remap users there or use Selection > Ctrl L > Link Materials or remap it in material properties   
+"Blender File" tab > remap users or Selection > Ctrl L > Link Materials or remap it in material properties   
 
-Or put everything, except tracks into one texture(but skins are in other of course) and align UVs for Android's "Plug and Play",  
+Or put everything, except tracks into one texture(but skins are in other of course) and align UVs, for Android's "Plug and Play",  
 there won't be performance difference, also max resolution that blitz supports is 8k  
 
 ## Custom lods
 1. Copy collection  
 2. Ctrl F2  0.001 to 1 or 1.001 to 2  
-3. Remap material users in blender file   
+3. Remap material users in "Blender File" tab     
 4. Merge wheels to L and R chassis_chassis  
 5. Now add Decimate > 0.675 > Select rest > Ctrl L > Copy Modifiers > Ctrl A > Visual Geometry to Mesh  
 6. Repeat for lod2 but copy stuff from lod1  
