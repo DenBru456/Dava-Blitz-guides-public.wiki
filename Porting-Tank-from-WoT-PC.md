@@ -44,6 +44,25 @@ it does have use if you plan to open wot pc model's in its format
 
 
 # Start
+
+## Rename materials  
+tracks  
+chassis  
+hull  
+turret  
+gun  
+
+other materials:  
+equipment  
+net  
+etc
+
+"Blender File" tab > remap users or Selection > Ctrl L > Link Materials or remap it in material properties   
+
+Or put everything, except tracks into one texture(but skins are in other of course) and align UVs, for Android's "Plug and Play",  
+there won't be performance difference, also max resolution that blitz supports is 8k  
+
+
 ## Preparing objects/meshes   
 Select > Tab > Z Wireframe > select pieces > Ctrl L > P >  
 Selection or Material(for equipment or net)  
@@ -77,22 +96,6 @@ Note: for lod 1 and rest, just keep wheel sets with suspension parts as it is
 You can try looking for them in XML, but usual set up is [this](https://github.com/DenBru456/Dava-Blitz-guides-public/wiki/Models)  
 You can use Ctrl + F2 for this, especially useful on wheels  
 
-## Rename materials  
-tracks  
-chassis  
-hull  
-turret  
-gun  
-
-other materials:  
-equipment  
-net  
-etc
-
-"Blender File" tab > remap users or Selection > Ctrl L > Link Materials or remap it in material properties   
-
-Or put everything, except tracks into one texture(but skins are in other of course) and align UVs, for Android's "Plug and Play",  
-there won't be performance difference, also max resolution that blitz supports is 8k  
 
 ## Custom lods
 1. Copy collection  
