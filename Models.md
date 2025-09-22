@@ -4,7 +4,8 @@ turret_01_lod0
 turret_01_nc_lod0
 gun_01_lod0  
 gun_01_mask_lod0    
-chassis_chassis_lod0  
+chassis_chassis_L_lod0  
+chassis_chassis_L_lod0    
 chassis_track_L_lod0  
 chassis_track_R_lod0  
 chassis_track_crash_L_lod0  
