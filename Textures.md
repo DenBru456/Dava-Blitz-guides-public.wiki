@@ -28,14 +28,19 @@ For some reason treads use same RGB and BC2 Linear, except one
 
 
 ## Encodings
-**BC3 Linear:**  
-AM, NM, NM/ANM, MISC, MASK, RM    
+**BC3:**  
+AM, PBR NM, MISC, MASK, RM    
 
 **BC3 sRGB:**  
 BC, tank PBR won't work without it    
-  
 
-**BC1 Linear no alpha(size over quality):**  
+**(Lesta new)BC5u:**    
+PBR NM and any Data texture, with Alpha moved to Red channel  
+
+**(Lesta new)BC1 sRGB:**  
+BaseColor without alpha    
+
+**BC1 no alpha(size over quality):**  
 Non PBR NM   
 Opaque color textures outside Tank type  
 Any Data texture, with Alpha moved to Red channel  
