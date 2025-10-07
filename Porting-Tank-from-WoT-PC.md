@@ -105,7 +105,7 @@ You can use Ctrl + F2 for this, especially useful on wheels
 OR just Duplicate it   
 3. Merge wheels to L and R chassis_chassis  
 4. Now add Decimate > 0.675 > Select rest > Ctrl L > Copy Modifiers > Ctrl A > Visual Geometry to Mesh  
-For detailed stuff use 0.6 value and maybe set angle to 20   
+For detailed stuff use 0.6 value and maybe set angle to 10-20   
 For chassis_chassis use 0.675 and angle it from 10-15 for lod1 and 15-20 for lod2   
 5. Repeat for lod2 but copy stuff from lod1  
 6. Ctrl F2  0.001 to 1 or 1.001 to 2  
