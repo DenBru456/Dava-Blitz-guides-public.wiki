@@ -111,7 +111,7 @@ For chassis_chassis use angle 10-15 for lod1 and 15-20 for lod2
 5. Repeat for lod2 but copy/duplicate stuff from lod1  
 6. Ctrl F2  0.001 to 1 or 1.001 to 2  
 
-Basically play with it - some stuff can look better with collapse angle, some with planar even at 50  
+Basically play with it - some stuff can look better with collapse angle, some with planar even at 50. on tank basic with nets, usual 0.675 and 0.6 is enough mostly  
 
 
 
