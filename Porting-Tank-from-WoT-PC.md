@@ -46,7 +46,8 @@ it does have use if you plan to open wot pc model's in its format
 # Start
 
 ## Rename materials  
-tracks  
+tracks   
+HUGE note: better name track something like Name_track_mtr or track_ - for some reason only this makes 4 tracked(usual + emergency) vehicles have working tracks   
 chassis  
 hull  
 turret  
@@ -113,6 +114,8 @@ For chassis_chassis use angle 10-15 for lod1 and 15-20 for lod2
 
 Basically play with it - some stuff can look better with collapse angle, some with planar even at 50. on tank basic with nets, usual 0.675 and 0.6 is enough mostly  
 
+I mostly use planar in decimate for lod1 and collapse for lod2  
+For nets and even tracks I use planar and weld  
 
 
 
