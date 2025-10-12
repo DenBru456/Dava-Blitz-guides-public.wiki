@@ -32,7 +32,9 @@ For some reason treads use same RGB and BC2 Linear, except one
 AM, PBR NM, MISC, MASK, RM    
 
 **BC3 sRGB:**  
-BC, tank PBR won't work without it    
+BC, tank PBR won't work without it(actually it will but colors will be off)      
+[You actually can save it as linear by using photoshop level 2.02-2.09 or 2.2](https://github.com/DenBru456/Dava-Blitz-guides-public/blob/main/wiki_images/)   
+![image](https://github.com/DenBru456/Dava-Blitz-guides-public/blob/main/wiki_images/BC_PBR_as_linear/Aeson_about_BC_1.webp)  
 
 **(Lesta new)BC5u:**    
 PBR NM and any Data texture, with Alpha moved to Red channel  
