@@ -56,8 +56,8 @@ A8 is usually in legendary camos but works on any CM
 
 
 ## Extensions
-DDS - main one  
-PNG, TGA - iirc have higher priority  
+DDS - main one and with suffix .dx11 highest priority    
+PNG, TGA - higher priority over dds without .dx11 suffix    
 PVR - for pc any texture as dds would do stuff same   
  
 # Tools
