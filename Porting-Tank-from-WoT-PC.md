@@ -47,7 +47,9 @@ it does have use if you plan to open wot pc model's in its format
 
 ## Rename materials  
 tracks   
-HUGE note: better name track something like Name_track_mtr or track_ - for some reason only this makes 4 tracked(usual + emergency) vehicles have working tracks   
+HUGE note: better name track something like Name_track_mtr or track_ - for some reason only this makes 4 tracked(usual + emergency) vehicles have working
+Example: Name_track_ or track_Name or just track_  
+tracks   
 chassis  
 hull  
 turret  
