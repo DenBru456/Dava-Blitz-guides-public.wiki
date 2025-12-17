@@ -27,6 +27,13 @@ G - ambient occlusion
 B -  no idea, but can be seen on E50M 3d style    
 A - usual camo mask  
 
+dirt mask:
+AO green - density/where to apply
+AO red....? I assume it means where to apply faster
+Metallic - material maters, dark - nothing, white covers with snow(AO is default) on colored areas but not dark. Does not care about AO in full black or white. Same behavior with AO
+Gloss - black still shows up but white not
+Conclusion AO + material + snow = dirt
+
 
 
 
